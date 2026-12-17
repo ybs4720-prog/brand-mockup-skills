@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""_포즈기록.md 겹침 검사 (04-mockup 검수 기준 B3·B4·B5·B6).
+"""_포즈기록.md 겹침 검사 (03-cut-ref-board 검수 기준 P2·P3·P4·P5).
 
 사용:
   python check_pose_log.py <_포즈기록.md> [--section 2회차] [--section 최종 ...]

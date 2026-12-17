@@ -1,12 +1,12 @@
 {
-  "name": "brand-mockup-marketplace",
+  "name": "sub-thumbnail-marketplace",
   "owner": { "name": "yeoul-week3" },
   "plugins": [
     {
-      "name": "brand-mockup-skills",
+      "name": "sub-thumbnail-mockup-skills",
       "source": "./",
-      "description": "시장 레퍼런스 기반 브랜드 디자인 시안 스킬 묶음",
-      "version": "1.0.0"
+      "description": "보조 썸네일(상품 상세 보조 이미지) 시안 스킬 묶음",
+      "version": "2.0.0"
     }
   ]
 }

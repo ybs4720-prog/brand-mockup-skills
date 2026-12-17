@@ -1,4 +1,4 @@
-"""PSD 레이어 조립 (06-layered-psd)
+"""PSD 레이어 조립 (06-bg-layer-psd)
 
 레이어 PNG들을 Photoshop(2020+) COM으로 한 PSD에 쌓고, 글자는 진짜 텍스트 레이어로 넣는다.
 Photoshop이 안 되면 psd-tools로 픽셀 레이어 PSD(글자=래스터)로 대체.

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""상품 이미지 시안·합성본 기계 검사 (04-mockup 검수 기준 B9·B10).
+"""상품 이미지 시안·합성본 기계 검사 (05-tone-check 검수 기준 T1·T2).
 
 사용:
   python check_image.py <이미지 또는 폴더> [...] [--aspect 9:16|1:1|any] [--min-side 1024]
